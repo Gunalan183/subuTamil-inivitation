@@ -263,6 +263,60 @@ img { display: block; max-width: 100%; }
 .story-section {
   background: linear-gradient(160deg, var(--white) 0%, var(--cream2) 100%);
 }
+
+/* ── Families ───────────────────────────────────────────── */
+.families-section {
+  background: linear-gradient(160deg, #fef5f8 0%, #fef0f4 100%);
+}
+.families-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.family-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  border: 1px solid rgba(217, 135, 157, 0.2);
+  box-shadow: 0 4px 30px rgba(176, 80, 112, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+.family-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(176, 80, 112, 0.15);
+}
+.family-side-label {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+.family-names {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 1.2rem;
+}
+.family-amp {
+  color: var(--rose);
+  font-family: var(--script);
+  font-size: 1.6rem;
+  margin: 0 0.3rem;
+}
+.family-location {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--text-lt);
+  line-height: 1.7;
+}
 .story-card {
   background: var(--white); border-radius: 16px;
   padding: 3rem 2.5rem;
@@ -512,6 +566,7 @@ img { display: block; max-width: 100%; }
   .gallery-grid { grid-template-columns: repeat(2,1fr); }
   .nav-links { display: none; }
   .hero-content { padding-top: 5rem; }
+  .families-grid { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 @media (max-width: 400px) {
   .gallery-grid { grid-template-columns: 1fr 1fr; }
